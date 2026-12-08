@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nova Studio — biznesingiz uchun zamonaviy raqamli yechimlar.">
+  <title>Nova Studio | Raqamli yechimlar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <nav class="container navbar" aria-label="Asosiy menyu">
+      <a class="logo" href="#home">nova<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menyuni ochish">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#home">Bosh sahifa</a>
+        <a href="#about">Biz haqimizda</a>
+        <a href="#services">Xizmatlar</a>
+        <a href="#contact">Aloqa</a>
+        <a class="button button-small" href="#signup">Ro‘yxatdan o‘tish</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <!-- Hero -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">NOVA STUDIO / DIGITAL AGENCY</p>
+          <h1>G‘oyalaringizni <span>raqamli kelajakka</span> aylantiramiz.</h1>
+          <p class="lead">Biznesingiz uchun chiroyli, tezkor va foydalanish uchun qulay veb-saytlar yaratamiz.</p>
+          <div class="actions"><a class="button" href="#signup">Boshlash ↗</a><a class="button button-outline" href="#services">Xizmatlarni ko‘rish</a></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-window"><div class="window-top">● ● ● <span>nova.studio</span></div><div class="window-body"><span class="art-label">DESIGN / DEVELOP / GROW</span><strong>Make<br>it happen<span>.</span></strong><div class="art-bars"><i></i><i></i><i></i><i></i><i></i></div></div></div>
+          <div class="art-note">✳ &nbsp; Built for tomorrow</div>
+        </div>
+      </div>
+    </section>
+    <!-- About us -->
+    <section class="section about" id="about">
+      <div class="container two-columns">
+        <div><p class="eyebrow">01 / BIZ HAQIMIZDA</p><h2>Texnologiya va ijod bir joyda.</h2></div>
+        <div><p>Nova Studio — raqamli mahsulotlar yaratishga ixtisoslashgan namunaviy jamoa. Biz murakkab g‘oyalarni sodda va qulay interfeyslarga aylantiramiz.</p><p>Har bir loyihada sifatli kod, zamonaviy dizayn va foydalanuvchi tajribasiga e’tibor beramiz.</p></div>
+      </div>
+    </section>
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container"><p class="eyebrow">02 / XIZMATLAR</p><h2>Biz nimalar qilamiz?</h2><p class="section-description">G‘oyadan tayyor mahsulotgacha bo‘lgan raqamli yechimlar.</p>
+        <div class="service-grid">
+          <article class="service-card"><span class="service-icon" aria-hidden="true">&lt;/&gt;</span><h3>Web Development</h3><p>Tezkor, responsive va sifatli veb-saytlarni ishlab chiqish.</p><a href="#contact">Bog‘lanish ↗</a></article>
+          <article class="service-card"><span class="service-icon" aria-hidden="true">✳</span><h3>UI/UX Design</h3><p>Chiroyli va tushunarli foydalanuvchi interfeyslarini loyihalash.</p><a href="#contact">Bog‘lanish ↗</a></article>
+          <article class="service-card"><span class="service-icon" aria-hidden="true">↗</span><h3>Digital Strategy</h3><p>Biznesingiz uchun raqamli rivojlanish strategiyasini shakllantirish.</p><a href="#contact">Bog‘lanish ↗</a></article>
+        </div>
+      </div>
+    </section>
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container two-columns"><div><p class="eyebrow">03 / ALOQA</p><h2>Birgalikda yangi loyiha boshlaymiz.</h2><p>Savollaringiz yoki loyiha g‘oyangiz bo‘lsa, quyidagi formadan foydalaning.</p><p class="demo-note">Demo: xabar serverga yuborilmaydi.</p></div>
+        <form id="contact-form" class="form-panel">
+          <label for="contact-name">Ismingiz</label><input id="contact-name" name="name" autocomplete="name" required maxlength="100" placeholder="Ismingiz">
+          <label for="contact-email">Email</label><input id="contact-email" name="email" type="email" autocomplete="email" required placeholder="name@example.com">
+          <label for="message">Xabaringiz</label><textarea id="message" name="message" rows="4" required maxlength="2000" placeholder="Loyihangiz haqida yozing..."></textarea>
+          <button class="button" type="submit">Xabar yuborish ↗</button><p class="form-status" id="contact-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+    <!-- Sign up -->
+    <section class="section" id="signup"><div class="container signup-panel two-columns">
+      <div><p class="eyebrow">04 / SIGN UP</p><h2>Kelajakni bugundan boshlang.</h2><p>Ro‘yxatdan o‘tish formasini sinab ko‘ring.</p><p class="demo-note">Demo: akkaunt yaratilmaydi. Haqiqiy parolingizni kiritmang.</p></div>
+      <form id="signup-form" class="form-panel">
+        <label for="signup-name">Ismingiz</label><input id="signup-name" name="name" autocomplete="name" required maxlength="100" placeholder="Ismingiz">
+        <label for="signup-email">Email</label><input id="signup-email" name="email" type="email" autocomplete="email" required placeholder="name@example.com">
+        <label for="signup-password">Parol (kamida 8 belgi)</label><input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="8" required placeholder="Kamida 8 belgi">
+        <button class="button" type="submit">Ro‘yxatdan o‘tish ↗</button><p class="form-status" id="signup-status" role="status"></p>
+      </form>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="#home">nova<span>.</span></a><p>© <span id="year"></span> Nova Studio. Barcha huquqlar himoyalangan.</p></div></footer>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Sahifa tepasiga qaytish" hidden>↑</button>
+</body>
+</html>
